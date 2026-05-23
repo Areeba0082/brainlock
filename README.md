@@ -29,6 +29,8 @@ brainlock/
 ├── requirements.txt  # Python dependencies
 └── brainlock.db      # Auto-created SQLite database on first run
 ```
+<img height="200" alt="image" src="https://github.com/user-attachments/assets/fd459693-b532-4809-93ef-20b4b3daae8e" />
+
 
 ## 🔐 Security Notes
 - Passwords are hashed with bcrypt (work factor 12)
